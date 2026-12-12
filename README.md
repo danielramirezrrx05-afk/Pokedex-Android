@@ -1,6 +1,6 @@
 # Pokédex Nacional · Práctica 7
 
-Alumno: Josias Daniel Ramirez River
+Alumno: Josias Daniel Ramirez Rivera
 
 Profesor: Gustavo Moisés Romero González
 
